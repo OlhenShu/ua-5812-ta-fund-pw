@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "lecture:verify": "node src/lecture-02/verify.mjs",
     "test": "playwright test",
     "typecheck": "tsc --noEmit"
   },

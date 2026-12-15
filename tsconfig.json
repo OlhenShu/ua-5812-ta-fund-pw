@@ -10,5 +10,15 @@
     "types": ["node"]
   },
   "include": ["**/*.ts"],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules",
+    "src/lecture-02/01-js-bug.ts",
+    "src/lecture-02/09-fn-errors.ts",
+    "src/lecture-02/10-return-type.ts",
+    "src/lecture-02/12-find.ts",
+    "src/lecture-02/16-obj-errors.ts",
+    "src/lecture-02/19-union-err.ts",
+    "src/lecture-02/21-narrowing-err.ts",
+    "src/lecture-02/26-widening.ts"
+  ]
 }
