@@ -7,8 +7,16 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
-    "types": ["node"]
+    "types": ["node"],
+    "allowImportingTsExtensions": true,
+    "noEmit": true
   },
   "include": ["**/*.ts"],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules",
+    "src/lecture-03/playground/err.ts",
+    "src/lecture-03/playground/excess.ts",
+    "src/lecture-03/playground/stand.ts",
+    "src/lecture-03/playground/abstract.ts"
+  ]
 }
