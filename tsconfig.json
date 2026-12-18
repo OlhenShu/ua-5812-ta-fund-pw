@@ -1,14 +1,27 @@
 {
   "compilerOptions": {
-    "target": "ESNext",
-    "module": "NodeNext",
-    "moduleResolution": "NodeNext",
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
     "strict": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
-    "types": ["node"]
+    "types": ["node"],
+    "noEmit": true
   },
-  "include": ["**/*.ts"],
-  "exclude": ["node_modules"]
+  "include": ["src/**/*.ts", "tests/**/*.ts", "playground/**/*.ts", "playwright.config.ts"],
+  "exclude": [
+    "node_modules",
+    "playground/bugs.ts",
+    "playground/err-async-return.ts",
+    "playground/err-method.ts",
+    "playground/err-typed.ts",
+    "playground/err-condition.ts",
+    "playground/err-forgotten-async.ts"
+  ]
 }
