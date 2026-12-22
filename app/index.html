@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>todos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="course">Playwright Test Runner</p>
+      <h1>todos</h1>
+      <p class="lead">Додайте справу, позначте виконаною і відфільтруйте список.</p>
+    </header>
+
+    <section class="todoapp" aria-label="Список справ">
+      <form class="composer" id="composer">
+        <label class="sr-only" for="new-todo">Нова справа</label>
+        <input
+          id="new-todo"
+          class="new-todo"
+          name="todo"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+          autofocus
+        >
+      </form>
+
+      <section class="board" id="board" hidden>
+        <div class="toolbar">
+          <label class="toggle-all-wrap">
+            <input id="toggle-all" class="toggle-all" type="checkbox">
+            <span>Позначити всі</span>
+          </label>
+          <p class="count" id="count"></p>
+        </div>
+
+        <ul class="todo-list" id="todo-list"></ul>
+
+        <footer class="footer">
+          <ul class="filters">
+            <li><a href="#/" data-filter="all">All</a></li>
+            <li><a href="#/active" data-filter="active">Active</a></li>
+            <li><a href="#/completed" data-filter="completed">Completed</a></li>
+          </ul>
+          <button class="clear-completed" id="clear-completed" type="button" hidden>
+            Clear completed
+          </button>
+        </footer>
+      </section>
+    </section>
+
+    <p class="hint">Подвійний клік редагує справу. Enter зберігає, Escape скасовує.</p>
+  </main>
+
+  <template id="todo-template">
+    <li data-testid="todo-item">
+      <div class="view">
+        <input class="toggle" type="checkbox">
+        <label data-testid="todo-title"></label>
+        <button class="destroy" type="button" aria-label="Видалити справу">×</button>
+      </div>
+      <input class="edit" aria-label="Редагувати справу">
+    </li>
+  </template>
+
+  <script src="./app.js"></script>
+</body>
+</html>
